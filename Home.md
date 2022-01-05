@@ -39,5 +39,6 @@ Escenarios:
 >> Flujo normal
 >> Registro de vacunación de una sola dosis.
 >> Flujo normal + vacuna de una dosis.
+
 > Fallidos:
 >> Flujo básico + cancelar ingreso. 
